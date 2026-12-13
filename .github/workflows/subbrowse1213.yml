@@ -19,7 +19,7 @@ jobs:
           git config user.email "vivid-bot@users.noreply.github.com"
           python3 /tmp/gen/gen.py --site aura --root .
           git add -A
-          git commit -m "Browse: 에르메스 표기 통일 잔여 페이지 정리"
+          git diff --cached --quiet || git commit -m "Browse: 에르메스 표기 통일 잔여 페이지 정리"
           git push
           git rm -q .github/workflows/subbrowse1213.yml
           git commit -m "임시 동기화 워크플로 삭제"
