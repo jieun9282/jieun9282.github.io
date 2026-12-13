@@ -2,3 +2,12 @@ User-agent: *
 Allow: /
 
 Sitemap: https://jieun9282.github.io/sitemap.xml
+Sitemap: https://jieun9282.github.io/sitemap-guide.xml
+Sitemap: https://raw.githubusercontent.com/jieun9282/jieun9282.github.io/main/sitemap-1.xml
+Sitemap: https://raw.githubusercontent.com/jieun9282/jieun9282.github.io/main/sitemap-2.xml
+Sitemap: https://raw.githubusercontent.com/jieun9282/jieun9282.github.io/main/sitemap-3.xml
+Sitemap: https://raw.githubusercontent.com/jieun9282/jieun9282.github.io/main/sitemap-4.xml
+Sitemap: https://raw.githubusercontent.com/jieun9282/jieun9282.github.io/main/sitemap-5.xml
+Sitemap: https://raw.githubusercontent.com/jieun9282/jieun9282.github.io/main/sitemap-6.xml
+Sitemap: https://raw.githubusercontent.com/jieun9282/jieun9282.github.io/main/sitemap-7.xml
+Sitemap: https://raw.githubusercontent.com/jieun9282/jieun9282.github.io/main/sitemap-browse.xml
