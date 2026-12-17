@@ -1,0 +1,31 @@
+name: sync1217c
+# 정리: 저장소 루트에 남은 sync1217b.yml 사본을 지운다(워크플로 파일 자신도 함께 삭제).
+
+on:
+  push:
+    paths:
+      - '.github/workflows/sync1217c.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  clean:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - name: 루트 사본 삭제
+        run: |
+          set -euo pipefail
+          git config user.name "vivid-bot"
+          git config user.email "vivid-bot@users.noreply.github.com"
+          ls -l sync1217b.yml || true
+          git rm -q sync1217b.yml
+          git rm -q .github/workflows/sync1217c.yml
+          git commit -q -m "Cleanup: 루트에 남은 sync1217b.yml 사본 삭제"
+          git push origin HEAD:main
+          echo "HEAD $(git rev-parse HEAD)"
