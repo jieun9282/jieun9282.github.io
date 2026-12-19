@@ -11,3 +11,4 @@ Sitemap: https://raw.githubusercontent.com/jieun9282/jieun9282.github.io/main/si
 Sitemap: https://raw.githubusercontent.com/jieun9282/jieun9282.github.io/main/sitemap-6.xml
 Sitemap: https://raw.githubusercontent.com/jieun9282/jieun9282.github.io/main/sitemap-7.xml
 Sitemap: https://raw.githubusercontent.com/jieun9282/jieun9282.github.io/main/sitemap-browse.xml
+Sitemap: https://jieun9282.github.io/sitemap-m.xml
