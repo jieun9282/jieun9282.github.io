@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="ko" class="rxd rx-aura">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -1595,6 +1595,440 @@ body.shared-view #wishSavePhotos{display:none !important}
 .d-model-link:active{opacity:.82}
 </style>
 <script src="/contact.js" defer></script>
+<!-- ===== rx-design 2026-12-28: aura full redesign (4-site differentiation) ===== -->
+<link id="rx-fonts" rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=DM+Sans:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript id="rx-fonts-ns"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Syne:wght@500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=DM+Sans:wght@400;500;700&family=Noto+Sans+KR:wght@400;500;700;900&display=swap"></noscript>
+<style id="rx-design">
+/* ============================================================================
+   AURA VAULT — "Modern Architectural Stone Vault / Lookbook"  (rx-aura, 2026-12-28)
+   웜 샌드스톤 #ECE8E1 · 매트 화이트 #FFFFFF · 딥 슬레이트 네이비 #1C314D · Syne / Plus Jakarta Sans
+   스플릿 워드마크(AURA · VAULT) + 네이비 포인트 바 · 벤토 모자이크 히어로
+   · 스톤 매팅 프레임 카드(3열) · 네이비 필터 박스 · 모던 룩북 푸터
+   ========================================================================== */
+html.rx-aura{
+  --bg:#ECE8E1; --paper:#FFFFFF; --ink:#17181A; --ink-soft:#3B3A36; --muted:#8C8578;
+  --line:#D8D2C7; --line-soft:#E8E3DA; --accent:#1C314D; --accent-soft:#E1E7EF;
+  --radius:10px; --shadow:0 16px 36px rgba(23,24,26,.12); --hdr:70px;
+  --rx-display:"Syne","Noto Sans KR",sans-serif;
+  --rx-ui:"Plus Jakarta Sans","Noto Sans KR",sans-serif;
+  --rx-sans:"DM Sans","Noto Sans KR",sans-serif;
+}
+html.rx-aura{background:#ECE8E1}
+html.rx-aura body{background:#ECE8E1; color:#17181A; font-family:var(--rx-sans); font-weight:400; letter-spacing:-.005em}
+html.rx-aura ::selection{background:#1C314D; color:#EEF2F7}
+
+/* ---------------- 딥 슬레이트 네이비 포인트 바 + 헤더 ---------------- */
+html.rx-aura .topnote{
+  background:#1C314D; color:#EEF2F7; height:34px; font-family:var(--rx-ui);
+  font-size:10.5px; font-weight:600; letter-spacing:.02em;
+}
+html.rx-aura .topnote .tn-dot{background:#8FA6C2; width:6px; height:6px}
+html.rx-aura .topnote .tn-a{background:#EEF2F7; color:#1C314D; border-radius:999px; font-weight:700; letter-spacing:.02em}
+html.rx-aura .topnote .tn-a svg{color:#1C314D}
+html.rx-aura .hdr{
+  height:var(--hdr); padding:0 14px; background:#FFFFFF; border-bottom:4px solid #1C314D;
+  display:grid; grid-template-columns:auto 1fr auto; align-items:center;
+}
+html.rx-aura .hdr #menuBtn{grid-column:1; color:#17181A}
+html.rx-aura .hdr .logo{
+  grid-column:2; justify-self:start; margin:0 0 0 6px; padding:0; font-size:0; line-height:1;
+  display:inline-flex; align-items:baseline; white-space:nowrap;
+}
+html.rx-aura .hdr .logo::before{
+  content:"AURA"; font-family:var(--rx-display); font-size:29px; font-weight:800;
+  letter-spacing:-.035em; color:#17181A; line-height:1;
+}
+html.rx-aura .hdr .logo::after{
+  content:"· VAULT"; font-family:var(--rx-display); font-size:29px; font-weight:800;
+  letter-spacing:-.035em; color:#1C314D; line-height:1; margin-left:7px;
+}
+html.rx-aura .hdr-right{grid-column:3; justify-self:end}
+html.rx-aura .hdr .ic{color:#17181A; border-radius:8px}
+html.rx-aura .hdr .ic svg{stroke-width:1.9}
+html.rx-aura .hdr .ic:active{background:#E1E7EF}
+html.rx-aura .badge{background:#1C314D; color:#EEF2F7; border-radius:6px; font-family:var(--rx-ui); font-weight:700}
+
+/* ---------------- 박스형 카테고리 칩 내비 ---------------- */
+html.rx-aura .catmenu{
+  background:#FFFFFF; border-bottom:1px solid #D9D3C9; gap:8px; padding:14px 18px 13px;
+  justify-content:flex-start;
+}
+html.rx-aura .catmenu a{
+  flex:none; padding:9px 17px; border:1.5px solid #1A1D22; border-radius:8px; background:#FFFFFF;
+  font-family:var(--rx-ui); font-size:12px; font-weight:700; letter-spacing:0;
+  color:#17181A; text-transform:none; line-height:1.2; transition:background .16s, color .16s, border-color .16s;
+}
+html.rx-aura .catmenu a.on{background:#1C314D; border-color:#1C314D; color:#EEF2F7}
+html.rx-aura .catmenu a:hover{border-color:#1C314D}
+
+/* ---------------- 히어로: 벤토 모자이크 ---------------- */
+html.rx-aura .hero{background:#ECE8E1; padding:18px 0 0}
+html.rx-aura .hero-inner{
+  position:relative; display:grid; grid-template-columns:minmax(0,1.62fr) minmax(0,1fr);
+  grid-template-rows:minmax(0,1fr) minmax(0,1fr); gap:14px;
+  max-width:1400px; margin:0 auto; padding:0 28px;
+  height:min(68vh,560px); min-height:460px; overflow:visible; background:transparent;
+}
+html.rx-aura .hero-media{
+  grid-column:1; grid-row:1 / 3; position:relative; inset:auto; width:100%; height:100%;
+  aspect-ratio:auto; border-radius:18px; overflow:hidden; background:#D9D3C8;
+  box-shadow:0 20px 44px rgba(23,24,26,.16);
+}
+html.rx-aura .hero-media::after{
+  content:"COLLECTION 2026"; position:absolute; top:18px; left:18px; z-index:3;
+  background:#1C314D; color:#EEF2F7; font-family:var(--rx-ui); font-size:10px; font-weight:700;
+  letter-spacing:.14em; padding:8px 14px; border-radius:999px; line-height:1;
+}
+html.rx-aura .hero-img{width:100%; height:100%; object-fit:cover; object-position:50% 42%; filter:saturate(.92) contrast(1.04)}
+html.rx-aura .hero-veil{
+  display:block; background:linear-gradient(104deg,
+    rgba(16,18,17,.86) 0%, rgba(16,18,17,.62) 34%, rgba(16,18,17,.14) 62%, rgba(16,18,17,.02) 100%);
+}
+html.rx-aura .hero-copy{
+  position:absolute; left:56px; bottom:44px; right:auto; top:auto; transform:none; z-index:4;
+  width:min(560px,54%); padding:0; text-align:left; color:#EEF2F7;
+}
+html.rx-aura .hero-copy .k{
+  display:inline-flex; align-items:center; gap:9px; font-family:var(--rx-ui); font-size:11px;
+  font-weight:700; letter-spacing:.1em; color:#E6E2DA; text-transform:uppercase;
+}
+html.rx-aura .hero-copy .k::before{content:""; width:8px; height:8px; background:#8FA6C2; border-radius:2px; display:inline-block}
+html.rx-aura .hero-copy h1{
+  font-family:var(--rx-display); font-size:clamp(44px,4.9vw,74px); font-weight:800;
+  line-height:.9; letter-spacing:-.04em; margin:14px 0 14px; color:#FFFFFF; text-transform:uppercase;
+  white-space:nowrap;
+}
+html.rx-aura .hero-copy p{
+  font-family:var(--rx-sans); font-size:12.5px; font-weight:400; line-height:1.75; color:#E6E2DA;
+  margin:0 0 20px; max-width:400px; letter-spacing:0;
+}
+html.rx-aura .hero-btns{justify-content:flex-start; gap:9px}
+html.rx-aura .hero-cta{
+  background:#1C314D; color:#EEF2F7; border:0; border-radius:8px;
+  padding:16px 28px; padding-left:calc(28px + .04em); font-family:var(--rx-ui);
+  font-size:11px; font-weight:700; letter-spacing:.04em; text-transform:uppercase;
+  box-shadow:0 12px 26px rgba(16,36,29,.4);
+}
+html.rx-aura .hero-cta svg{stroke:#EEF2F7; width:13px; height:13px}
+html.rx-aura .hero-cta:hover{background:#15273E}
+html.rx-aura .hero-kakao{
+  background:#FFFFFF; color:#17181A; border:0; border-radius:8px;
+  padding:16px 20px; font-family:var(--rx-ui); font-size:11px; font-weight:700; letter-spacing:.02em;
+  text-transform:uppercase;
+}
+html.rx-aura .hero-kakao svg{color:#17181A}
+
+/* 벤토 서브 타일 (JS가 실제 상품 사진 + 네이비 통계 타일을 넣는다) */
+html.rx-aura .rx-bento-tile{border-radius:18px; overflow:hidden; position:relative; min-width:0; min-height:0}
+html.rx-aura .rx-bento-photo{
+  grid-column:2; grid-row:1; margin:0; background:#D9D3C8; height:100%;
+  box-shadow:0 20px 44px rgba(23,24,26,.14);
+}
+html.rx-aura .rx-bento-photo img{width:100%; height:100%; object-fit:cover; display:block; filter:saturate(.94)}
+html.rx-aura .rx-bento-photo::after{
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:linear-gradient(180deg, rgba(16,18,17,0) 52%, rgba(16,18,17,.72) 100%);
+}
+html.rx-aura .rx-bento-photo figcaption{
+  position:absolute; left:16px; right:16px; bottom:14px; z-index:2; color:#FFFFFF;
+  font-family:var(--rx-ui); font-size:10.5px; font-weight:700; letter-spacing:.02em;
+  white-space:nowrap; overflow:hidden; text-overflow:ellipsis;
+}
+html.rx-aura .rx-bento-tag{
+  position:absolute; top:14px; right:14px; z-index:2; background:#FFFFFF; color:#17181A;
+  font-family:var(--rx-ui); font-size:8.5px; font-weight:700; letter-spacing:.14em;
+  padding:6px 9px; border-radius:999px; line-height:1;
+}
+html.rx-aura .rx-bento-stat{
+  grid-column:2; grid-row:2; background:#1C314D; color:#EEF2F7; padding:22px 22px 20px;
+  display:flex; flex-direction:column; justify-content:space-between;
+  box-shadow:0 20px 44px rgba(16,36,29,.34);
+}
+html.rx-aura .rx-stat-k{
+  font-family:var(--rx-ui); font-size:9px; font-weight:700; letter-spacing:.2em; color:#9FB0C7;
+}
+html.rx-aura .rx-stat-mid{display:flex; align-items:baseline; gap:10px; margin:6px 0}
+html.rx-aura .rx-stat-n{
+  font-family:var(--rx-display); font-size:clamp(34px,3.4vw,52px); font-weight:800;
+  letter-spacing:-.03em; line-height:.95; color:#EEF2F7; font-variant-numeric:tabular-nums;
+}
+html.rx-aura .rx-stat-u{font-family:var(--rx-ui); font-size:11px; font-weight:700; letter-spacing:.14em; color:#8FA6C2}
+html.rx-aura .rx-stat-l{
+  font-family:var(--rx-sans); font-size:11px; font-weight:500; line-height:1.6; color:#B9C4D4;
+  border-top:1px solid rgba(244,241,234,.22); padding-top:10px;
+}
+html.rx-aura .hero-inner.rx-no-photo .rx-bento-stat{grid-row:1 / 3}
+
+/* 히어로 하단 스트립 */
+html.rx-aura .aura-strip{
+  display:flex; background:#FFFFFF; color:#17181A; border-top:1px solid #D9D3C9; border-bottom:1px solid #D9D3C9;
+  justify-content:center; flex-wrap:wrap; gap:6px 34px; padding:14px 20px; margin-top:18px;
+  font-family:var(--rx-ui); font-size:10px; font-weight:700; letter-spacing:.12em; text-transform:uppercase;
+}
+html.rx-aura .aura-strip b{color:#1C314D; font-weight:800}
+
+/* ---------------- 공지 ---------------- */
+html.rx-aura .notice{
+  background:#FFFFFF; border:0; border-radius:14px; margin:18px 14px 0; padding:14px 16px;
+  box-shadow:0 10px 24px rgba(23,24,26,.07);
+}
+html.rx-aura .notice .ni{background:#1C314D; border:0; border-radius:8px; color:#EEF2F7; width:38px; height:38px}
+html.rx-aura .notice .nt{font-family:var(--rx-ui); font-size:12px; font-weight:700; letter-spacing:-.005em; color:#17181A}
+html.rx-aura .notice .nd{font-family:var(--rx-sans); font-size:10px; color:#7C7568}
+html.rx-aura .notice .na{background:#1C314D; color:#EEF2F7; border-radius:8px; font-family:var(--rx-ui); font-size:9px; font-weight:700; letter-spacing:.06em; padding:10px 14px}
+
+/* ---------------- 검색 ---------------- */
+html.rx-aura .isearch{padding:20px 14px 2px}
+html.rx-aura .is-form{border:1.5px solid #17181A; background:#FFFFFF; height:54px; border-radius:12px; overflow:hidden}
+html.rx-aura .is-form .is-ic{color:#17181A; width:44px}
+html.rx-aura .is-form .is-ic svg{stroke-width:2}
+html.rx-aura .is-form input{font-family:var(--rx-sans); font-size:13px; font-weight:500; color:#17181A}
+html.rx-aura .is-form input::placeholder{font-family:var(--rx-sans); font-weight:500; font-size:12px; color:#96938D}
+html.rx-aura .is-btn{background:#1C314D; color:#EEF2F7; border-radius:8px; font-family:var(--rx-ui); font-size:10px; font-weight:700; letter-spacing:.1em; height:40px; padding:0 22px; margin:5px 6px 5px 0}
+html.rx-aura .is-keys .lbl{font-family:var(--rx-ui); font-weight:700; color:#1C314D; letter-spacing:.14em}
+html.rx-aura .is-keys button{font-family:var(--rx-ui); font-size:11px; font-weight:600; color:#5A554B}
+html.rx-aura .is-keys button:hover{color:#1C314D; border-bottom-color:#1C314D}
+
+/* ---------------- 오늘의 신상 (네이비 포인트 제목) ---------------- */
+html.rx-aura .today{padding:30px 14px 8px; max-width:1400px}
+html.rx-aura .today-head{padding:0 0 12px; border-bottom:2px solid #17181A; align-items:baseline}
+html.rx-aura .today-head .today-tabs{gap:11px; align-items:center}
+html.rx-aura .today-head .today-tabs::before{content:""; width:13px; height:13px; border-radius:3px; background:#1C314D; display:inline-block}
+html.rx-aura .today-head .ttab{
+  font-family:var(--rx-display); font-size:22px; font-weight:800; letter-spacing:-.02em;
+  text-transform:uppercase; color:#9E9C98; border-bottom:3px solid transparent; padding:0 0 5px; background:none;
+}
+html.rx-aura .today-head .ttab.on{color:#17181A; border-bottom-color:#1C314D}
+html.rx-aura .today-head .ttab-sep{display:none}
+html.rx-aura .today-head .more{font-family:var(--rx-ui); font-size:9.5px; font-weight:700; letter-spacing:.06em; color:#8C8578}
+html.rx-aura .today-brands{padding:14px 14px 2px; gap:6px}
+html.rx-aura .today-brands .tb-lbl{font-family:var(--rx-ui); font-size:9.5px; font-weight:700; letter-spacing:.08em; color:#1C314D}
+html.rx-aura .today-brands .tchip{background:#FFFFFF; border:1.5px solid #17181A; border-radius:8px; color:#17181A; font-family:var(--rx-ui); font-size:10px; font-weight:700; height:34px; padding:0 12px}
+html.rx-aura .today-brands .tchip.on{background:#1C314D; border-color:#1C314D; color:#EEF2F7}
+html.rx-aura .today-brand-all{padding:8px 14px 0}
+html.rx-aura .today-brand-all button{border:1.5px solid #1C314D; border-radius:8px; color:#1C314D; font-family:var(--rx-ui); font-size:10px; font-weight:700; height:34px; padding:0 12px}
+html.rx-aura .today-grid{grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px 8px; padding:18px 0 0}
+html.rx-aura .today-more{padding:24px 0 6px; text-align:left}
+html.rx-aura .today-more a{font-family:var(--rx-ui); font-size:10px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; color:#1C314D; border-bottom:2px solid #1C314D; padding-bottom:5px}
+
+/* ---------------- 카드: 스톤 매팅 프레임 ---------------- */
+html.rx-aura .grid .card, html.rx-aura .today-grid .card{
+  background:#E4DFD6; padding:8px; border-radius:10px; border:0; overflow:hidden;
+  transition:transform .18s ease, background .18s ease, box-shadow .18s ease;
+}
+html.rx-aura .grid .card:hover{transform:translateY(-3px); background:#DDD7CC; box-shadow:0 18px 36px rgba(23,24,26,.14)}
+html.rx-aura .card .thumb, html.rx-aura .today-grid .card .thumb{border-radius:7px; background:#D7D1C6; aspect-ratio:4/5; overflow:hidden}
+html.rx-aura .card .thumb img{border-radius:7px}
+html.rx-aura .card .card-body{padding:12px 4px 6px}
+html.rx-aura .card .brand-badge{
+  background:#1C314D; color:#EEF2F7; border-radius:6px; left:8px; bottom:8px;
+  padding:5px 8px; font-family:var(--rx-ui); font-size:7.5px; font-weight:700; letter-spacing:.08em; border:0;
+}
+html.rx-aura .card .new-badge{
+  background:#17181A; color:#EEF2F7; border-radius:6px; top:8px; left:8px;
+  padding:5px 7px; font-family:var(--rx-ui); font-size:7.5px; font-weight:800; letter-spacing:.08em; border:0;
+}
+html.rx-aura .card .rank-badge{background:#1C314D; color:#EEF2F7; border-radius:6px; top:8px; left:8px; font-family:var(--rx-display); font-weight:800}
+html.rx-aura .card .thumb-count{
+  background:rgba(23,24,26,.72); border-radius:6px; right:8px; bottom:8px; padding:4px 7px;
+  font-family:var(--rx-ui); font-size:8.5px; font-weight:700;
+}
+html.rx-aura .card .heart{color:#17181A}
+html.rx-aura .card .heart::before{background:#FFFFFF; border-radius:50%}
+html.rx-aura .card .heart.on{color:#1C314D}
+html.rx-aura .card .p-name{
+  font-family:var(--rx-ui); font-size:12.5px; font-weight:700; color:#17181A;
+  letter-spacing:-.01em; margin:0 0 5px; line-height:1.45;
+}
+html.rx-aura .card .p-meta{
+  font-family:var(--rx-ui); font-size:9px; font-weight:600; letter-spacing:.02em; color:#8C8578;
+  margin:0; text-transform:none;
+}
+html.rx-aura .card .p-meta .p-no{color:#8C8578; letter-spacing:.02em}
+html.rx-aura .card .p-meta .dot{background:#A5A196}
+html.rx-aura .card .p-meta .ask{font-size:9px; letter-spacing:.02em; color:#8C8578}
+
+/* ---------------- 카탈로그 ---------------- */
+html.rx-aura .catalog{margin-top:50px}
+html.rx-aura .cat-head{border-top:0; border-bottom:2px solid #17181A; padding:16px 0 0; background:transparent}
+html.rx-aura .cat-title{padding:0 14px 12px}
+html.rx-aura .cat-title h2{
+  font-family:var(--rx-display); font-size:30px; font-weight:800; letter-spacing:-.03em;
+  text-transform:uppercase; color:#17181A;
+}
+html.rx-aura .cat-title h2::before{
+  content:""; display:inline-block; width:14px; height:14px; border-radius:3px;
+  background:#1C314D; margin-right:12px; vertical-align:1px;
+}
+html.rx-aura .cat-title .c{font-family:var(--rx-ui); font-size:9.5px; font-weight:700; letter-spacing:.1em; color:#8C8578}
+html.rx-aura .tabs{gap:22px; padding:0 14px}
+html.rx-aura .tab{font-family:var(--rx-ui); font-size:13px; font-weight:700; letter-spacing:-.005em; color:#8C8578; min-height:46px; border-bottom:3px solid transparent}
+html.rx-aura .tab.active{color:#17181A; border-bottom-color:#1C314D; font-weight:800}
+html.rx-aura .brands{gap:7px; padding:12px 14px 14px}
+html.rx-aura .chip{
+  border:1.5px solid #1A1D22; border-radius:8px; background:#FFFFFF; color:#17181A;
+  font-family:var(--rx-ui); font-size:11px; font-weight:700; letter-spacing:0; padding:0 13px; min-height:38px;
+}
+html.rx-aura .chip .n{color:#8C8578; font-size:9.5px; font-weight:600}
+html.rx-aura .chip.active{background:#1C314D; border-color:#1C314D; color:#EEF2F7}
+html.rx-aura .chip.active .n{color:#B9C4D4}
+html.rx-aura .chip.week-chip, html.rx-aura .chip.season-chip{background:#FFFFFF; border-color:#1A1D22; color:#17181A}
+html.rx-aura .chip.week-chip.active, html.rx-aura .chip.season-chip.active{background:#1C314D; border-color:#1C314D; color:#EEF2F7}
+html.rx-aura .grid{grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px 8px; padding:20px 10px 32px}
+html.rx-aura .result-line{padding:16px 14px 0; font-family:var(--rx-ui); font-size:9.5px; font-weight:600; letter-spacing:.04em; color:#8C8578}
+html.rx-aura .result-line b{color:#17181A; font-weight:700}
+html.rx-aura .sortb{font-family:var(--rx-ui); font-size:10px; font-weight:700; color:#8C8578}
+html.rx-aura .sortb.on{color:#17181A; border-bottom-color:#1C314D}
+html.rx-aura .rl-copy{border:1.5px solid #1A1D22; border-radius:8px; background:#FFFFFF; color:#17181A; font-family:var(--rx-ui); font-size:9px; font-weight:700}
+html.rx-aura .search-note{background:#FFFFFF; border:1px solid #D8D2C7; border-radius:10px; color:#4A463E; margin:10px 14px 0}
+html.rx-aura .more-btn{border:1.5px solid #1C314D; border-radius:8px; background:#FFFFFF; color:#1C314D; font-family:var(--rx-ui); font-size:10px; font-weight:700; letter-spacing:.08em; text-transform:uppercase}
+
+/* ---------------- 푸터: 모던 룩북 (네이비 카드 패널) ---------------- */
+html.rx-aura footer{background:#ECE8E1; border-top:0; color:#17181A; margin-top:64px; padding:40px 18px 34px}
+html.rx-aura footer .wrap{
+  position:relative; background:#1C314D; color:#EEF2F7; border-radius:18px;
+  max-width:1400px; margin:0 auto; padding:46px 36px 34px; overflow:hidden;
+}
+html.rx-aura footer .wrap::before{
+  content:"AURA VAULT — LOOKBOOK 2026"; position:absolute; left:36px; top:22px;
+  font-family:var(--rx-ui); font-size:9px; font-weight:700; letter-spacing:.24em; color:#9FB0C7;
+}
+html.rx-aura footer .fmark{
+  font-family:var(--rx-display); font-size:46px; font-weight:800; letter-spacing:-.035em;
+  text-transform:uppercase; color:#EEF2F7; text-align:left; line-height:.92; padding:0; margin-top:16px;
+}
+html.rx-aura footer .fsub{color:#8FA6C2; font-family:var(--rx-ui); font-size:10px; font-weight:700; letter-spacing:.14em; margin:10px 0 30px}
+html.rx-aura footer .cols{border-top:1px solid rgba(244,241,234,.22); padding-top:26px; gap:28px}
+html.rx-aura footer h4{font-family:var(--rx-ui); font-size:10.5px; font-weight:700; letter-spacing:.1em; color:#EEF2F7}
+html.rx-aura footer p{color:#B9C4D4; font-family:var(--rx-sans); font-size:10.5px; line-height:1.95}
+html.rx-aura footer .f-kakao{background:#EEF2F7; color:#1C314D; border-radius:8px; font-family:var(--rx-ui); font-weight:700; letter-spacing:.02em}
+html.rx-aura footer .f-kakao svg{color:#1C314D}
+html.rx-aura footer .copy{border-top:1px solid rgba(244,241,234,.22); color:#9FB0C7}
+html.rx-aura footer .copy a.f-browse{color:#EEF2F7; border-bottom-color:#8A9AB2}
+
+/* ---------------- 기타: 플로팅 · 모바일바 · 서랍 · 상세 ---------------- */
+html.rx-aura .fab{background:#1C314D; color:#EEF2F7; border-radius:999px; font-family:var(--rx-ui); font-weight:700; letter-spacing:.02em; box-shadow:0 14px 30px rgba(16,36,29,.4)}
+html.rx-aura .fab svg{color:#8FA6C2}
+html.rx-aura .toTop{background:#FFFFFF; border-color:#D8D2C7; color:#17181A; border-radius:10px}
+html.rx-aura .drawer{background:#FFFFFF}
+html.rx-aura .drawer-head{border-bottom:2px solid #1C314D}
+html.rx-aura .drawer-head .t{font-family:var(--rx-display); font-weight:800; letter-spacing:-.02em}
+html.rx-aura .sp{background:#FFFFFF}
+html.rx-aura .sp input{font-family:var(--rx-ui); font-weight:600}
+html.rx-aura .sp-sug button.sg{border-radius:8px; border:1px solid #D8D2C7; background:#EEF2F7; color:#17181A; font-family:var(--rx-ui); font-weight:600}
+html.rx-aura .detail{background:#ECE8E1}
+html.rx-aura .d-hdr{background:rgba(255,255,255,.96); border-bottom:2px solid #1C314D}
+html.rx-aura .d-hdr .logo{font-family:var(--rx-display); font-weight:800; letter-spacing:-.02em}
+html.rx-aura .gal, html.rx-aura .gal-track figure{background:#E2DDD3}
+html.rx-aura .d-brand{font-family:var(--rx-ui); font-weight:700; letter-spacing:.14em; color:#1C314D}
+html.rx-aura .d-name{font-family:var(--rx-display); font-weight:800; font-size:22px; letter-spacing:-.02em; color:#17181A}
+html.rx-aura .d-note{background:#FFFFFF; border:1px solid #D8D2C7; border-radius:10px; color:#4A463E}
+html.rx-aura .d-guide{background:#FFFFFF; border:1px solid #D8D2C7; border-radius:12px}
+html.rx-aura .d-guide .gl{color:#1C314D; font-family:var(--rx-ui); font-weight:700}
+html.rx-aura .d-cta{background:rgba(237,233,226,.97); border-top:1px solid #D8D2C7}
+html.rx-aura .d-cta .btn-save, html.rx-aura .d-savebtn{border-radius:8px; border:1.5px solid #17181A; background:#FFFFFF; color:#17181A; font-family:var(--rx-ui); font-weight:700}
+html.rx-aura .btn-kakao{border-radius:8px; background:#1C314D; color:#EEF2F7; font-family:var(--rx-ui); font-weight:700}
+html.rx-aura .btn-kakao svg{color:#EEF2F7}
+html.rx-aura .wishbar{background:#ECE8E1; border-bottom-color:#D8D2C7}
+html.rx-aura .wishbar-btn{border-radius:8px}
+html.rx-aura .rel-card .ph, html.rx-aura .rec-card .ph{background:#E4DFD6; border-radius:8px}
+html.rx-aura .rel-card .nm{font-family:var(--rx-ui); font-weight:600}
+html.rx-aura .qr-card, html.rx-aura .kg-box{border-radius:14px}
+html.rx-aura .toast{border-radius:10px}
+
+/* 상세 보기 전환 버튼 — 네이비 */
+html.rx-aura .dvs-b{border-radius:8px; border:1.5px solid #1A1D22; background:#FFFFFF; color:#17181A; font-family:var(--rx-ui); font-weight:700}
+html.rx-aura .dvs-b b{color:#8C8578; border-left-color:#D8D2C7}
+html.rx-aura .dvs-b.on{background:#1C314D; border-color:#1C314D; color:#EEF2F7}
+html.rx-aura .dvs-b.on b{color:#EEF2F7; border-left-color:rgba(255,255,255,.3)}
+
+/* ---------------- 모바일 ---------------- */
+@media(max-width:899px){
+  html.rx-aura{--hdr:60px}
+  html.rx-aura .topnote{height:30px; font-size:9.5px; padding:0 10px}
+  html.rx-aura .hdr{padding:0 6px; border-bottom-width:3px}
+  html.rx-aura .hdr .logo{margin-left:2px}
+  html.rx-aura .hdr .logo::before, html.rx-aura .hdr .logo::after{font-size:21px}
+  html.rx-aura .catmenu{padding:10px 12px 10px; gap:6px}
+  html.rx-aura .catmenu a{padding:8px 12px; font-size:11px}
+
+  html.rx-aura .hero{padding:12px 0 0}
+  html.rx-aura .hero-inner{
+    grid-template-columns:minmax(0,1fr) minmax(0,1fr); grid-template-rows:auto auto auto;
+    gap:8px; padding:0 12px; height:auto; min-height:0; max-width:none;
+  }
+  html.rx-aura .hero-media{grid-column:1 / 3; grid-row:1; height:auto; aspect-ratio:4/3.4; border-radius:14px; box-shadow:0 14px 30px rgba(23,24,26,.14)}
+  html.rx-aura .hero-media::after{top:12px; left:12px; font-size:8.5px; padding:6px 10px}
+  html.rx-aura .hero-veil{background:linear-gradient(180deg, rgba(16,18,17,.06) 30%, rgba(16,18,17,.4) 100%)}
+  html.rx-aura .hero-copy{
+    grid-column:1 / 3; grid-row:2; position:relative; left:auto; right:auto; top:auto; bottom:auto;
+    transform:none; width:auto; padding:14px 4px 4px; text-align:left; color:#17181A;
+  }
+  html.rx-aura .hero-copy .k{font-size:9.5px; color:#1C314D}
+  html.rx-aura .hero-copy h1{font-size:clamp(28px,9.5vw,40px); color:#17181A; margin:10px 0 10px; line-height:.94; letter-spacing:-.045em; white-space:nowrap; overflow-wrap:normal; word-break:keep-all}
+  html.rx-aura .hero-copy p{font-size:11.5px; line-height:1.7; color:#4A463E; margin:0 0 16px; max-width:none}
+  html.rx-aura .hero-btns{gap:8px}
+  html.rx-aura .hero-cta{padding:14px 20px; font-size:10.5px}
+  html.rx-aura .hero-kakao{padding:14px 16px; font-size:10.5px}
+  html.rx-aura .rx-bento-tile{border-radius:14px}
+  html.rx-aura .rx-bento-photo{grid-column:1; grid-row:3; height:auto; aspect-ratio:1/1}
+  html.rx-aura .rx-bento-stat{grid-column:2; grid-row:3; padding:14px 14px 12px}
+  html.rx-aura .rx-bento-photo figcaption{left:10px; right:10px; bottom:10px; font-size:9px}
+  html.rx-aura .rx-bento-tag{top:10px; right:10px; font-size:7.5px; padding:5px 7px}
+  html.rx-aura .rx-stat-k{font-size:7.5px; letter-spacing:.14em}
+  html.rx-aura .rx-stat-n{font-size:30px}
+  html.rx-aura .rx-stat-u{font-size:8.5px}
+  html.rx-aura .rx-stat-l{font-size:9px; padding-top:7px}
+  html.rx-aura .aura-strip{gap:4px 16px; padding:10px 12px; font-size:8.5px; letter-spacing:.08em; margin-top:12px}
+
+  html.rx-aura .notice{margin:14px 12px 0; border-radius:12px}
+  html.rx-aura .isearch{padding:16px 12px 2px}
+  html.rx-aura .today{padding:24px 12px 8px}
+  html.rx-aura .today-head .ttab{font-size:17px}
+  html.rx-aura .today-grid{gap:10px 6px; padding:14px 0 0}
+  html.rx-aura .grid{gap:10px 6px; padding:14px 8px 28px}
+  html.rx-aura .grid .card, html.rx-aura .today-grid .card{padding:6px; border-radius:9px}
+  html.rx-aura .card .card-body{padding:9px 3px 4px}
+  html.rx-aura .card .p-name{font-size:11.5px}
+  html.rx-aura .catalog{margin-top:36px}
+  html.rx-aura .cat-title h2{font-size:23px}
+  html.rx-aura .tabs{gap:16px}
+  html.rx-aura .tab{font-size:12px}
+  html.rx-aura footer{padding:28px 12px 24px}
+  html.rx-aura footer .wrap{padding:38px 20px 24px; border-radius:14px}
+  html.rx-aura footer .wrap::before{left:20px; top:18px; font-size:8px}
+  html.rx-aura footer .fmark{font-size:32px}
+  html.rx-aura footer .fsub{font-size:9px; margin:8px 0 22px}
+  html.rx-aura footer .cols{grid-template-columns:1fr; gap:20px; padding-top:20px}
+  html.rx-aura .mbar{background:#FFFFFF; border-top:1px solid #D9D3C9}
+  html.rx-aura .mbar .mb{font-family:var(--rx-ui); font-weight:600}
+  html.rx-aura .mbar .mb-k{background:#1C314D; color:#EEF2F7; border-radius:8px; font-weight:700; margin-right:8px}
+  html.rx-aura .mbar .mb-k svg{fill:#EEF2F7}
+}
+
+/* ---------------- 태블릿 · PC ---------------- */
+@media(min-width:620px){
+  html.rx-aura .grid{grid-template-columns:repeat(3,minmax(0,1fr)); gap:20px 12px; padding:22px 18px 36px}
+  html.rx-aura .today-grid{grid-template-columns:repeat(3,minmax(0,1fr)); gap:18px 10px; padding:20px 0 0}
+}
+@media(min-width:900px){
+  html.rx-aura .notice{max-width:1400px; margin:20px auto 0; padding:16px 24px}
+  html.rx-aura .isearch{max-width:1400px; padding:22px 28px 2px}
+  html.rx-aura .today{padding:34px 28px 8px}
+  html.rx-aura .today-grid{grid-template-columns:repeat(4,minmax(0,1fr)); gap:20px 14px; padding:22px 0 0}
+  html.rx-aura .catalog{max-width:1400px; margin:56px auto 0}
+  html.rx-aura .cat-title, html.rx-aura .tabs, html.rx-aura .brands{padding-left:28px; padding-right:28px}
+  html.rx-aura .grid{grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px 18px; padding:24px 28px 50px}
+  html.rx-aura .result-line{padding:20px 28px 0}
+  html.rx-aura .search-note{margin:14px 28px 0}
+  html.rx-aura .card .p-name{font-size:13px}
+  html.rx-aura footer{padding:46px 28px 36px}
+  html.rx-aura footer .wrap{padding:48px 44px 36px}
+  html.rx-aura footer .wrap::before{left:44px; top:24px}
+  html.rx-aura footer .cols{grid-template-columns:1.4fr 1fr 1fr 1fr; gap:40px}
+}
+
+</style>
 </head>
 <body>
 
@@ -14428,6 +14862,85 @@ window.vividPushState = function(st, url){
   })();
 
 })();
+</script>
+<script id="rx-enhance">
+/* AURA VAULT — 벤토 모자이크 히어로: 메인 타일(원본 hero-media) 옆에
+   실제 상품 사진 타일 1개 + 딥그린 통계 타일 1개를 덧붙인다.
+   DOM·ID·JS 기능은 그대로 두고 타일만 추가한다. 사진이 없으면 통계 타일만 들어간다. */
+(function(){
+  function ready(fn){ if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', fn); else fn(); }
+  function imgUrl(u){
+    var base = String(u || '').split('#')[0].split('?')[0];
+    if(!base) return '';
+    if(/^(data|blob):/i.test(base)) return base;
+    return base + '?imageView2/2/w/800/format/webp/q/78';
+  }
+  function countText(){
+    var b = document.querySelector('.aura-strip b');
+    if(b && b.textContent) return b.textContent.trim();
+    var k = document.querySelector('.hero-copy .k');
+    var m = k && String(k.textContent || '').match(/([\d,]{3,})/);
+    return m ? m[1] : '';
+  }
+  ready(function(){
+    try{
+      var hero = document.querySelector('.hero');
+      var inner = hero && hero.querySelector('.hero-inner');
+      var media = inner && inner.querySelector('.hero-media');
+      if(!inner || !media) return;
+
+      var stat = document.createElement('div');
+      stat.className = 'rx-bento-tile rx-bento-stat';
+      var n = countText();
+      stat.innerHTML =
+        '<span class="rx-stat-k">THE VAULT · SELECTED ARCHIVE</span>' +
+        '<div class="rx-stat-mid"><b class="rx-stat-n">' + (n || '—') + '</b><span class="rx-stat-u">PIECES</span></div>' +
+        '<span class="rx-stat-l">가방 · 의류 · 신발 · 주얼리 — 실물 사진 그대로, 문의는 카카오톡으로</span>';
+
+      var photoWanted = [['all-60.json', '가방'], ['all-20.json', '의류']];
+      var chain = Promise.resolve(null);
+      photoWanted.forEach(function(pair){
+        chain = chain.then(function(found){
+          if(found) return found;
+          return fetch('data/l/n/' + pair[0] + '?t=' + Date.now())
+            .then(function(r){ return r.ok ? r.json() : []; })
+            .then(function(list){
+              if(!Array.isArray(list)) return null;
+              for(var i = 0; i < list.length; i++){
+                var it = list[i];
+                if(it && it.cv && it.d && (it.c === pair[1] || !pair[1])) return it;
+              }
+              return null;
+            }).catch(function(){ return null; });
+        });
+      });
+
+      chain.then(function(it){
+        if(it && it.cv){
+          var fig = document.createElement('figure');
+          fig.className = 'rx-bento-tile rx-bento-photo';
+          var tag = document.createElement('span');
+          tag.className = 'rx-bento-tag';
+          tag.textContent = 'LOOKBOOK';
+          var img = document.createElement('img');
+          img.loading = 'lazy'; img.decoding = 'async';
+          img.alt = String(it.n || '') + (it.d ? ' No.' + it.d : '');
+          img.src = imgUrl(it.cv);
+          img.onerror = function(){ this.style.opacity = '.2'; };
+          var cap = document.createElement('figcaption');
+          cap.textContent = (it.d ? 'No.' + it.d + ' — ' : '') + String(it.n || '');
+          fig.appendChild(tag); fig.appendChild(img); fig.appendChild(cap);
+          inner.insertBefore(fig, media.nextSibling);
+          inner.insertBefore(stat, fig.nextSibling);
+        } else {
+          inner.classList.add('rx-no-photo');
+          inner.insertBefore(stat, media.nextSibling);
+        }
+      });
+    }catch(e){}
+  });
+})();
+
 </script>
 </body>
 </html>
