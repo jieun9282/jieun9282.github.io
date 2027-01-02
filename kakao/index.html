@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#F6F3EC">
+<title>AURA VAULT | LINK</title>
+<meta name="description" content="AURA VAULT 카카오톡 아이디 연결 안내">
+<meta name="robots" content="noindex, nofollow">
+<meta name="googlebot" content="noindex, nofollow">
+<meta name="naverbot" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AURA VAULT">
+<meta property="og:title" content="AURA VAULT | LINK">
+<meta property="og:description" content="카카오톡 아이디를 복사해 친구 추가 후 문의해 주세요.">
+<meta property="og:url" content="https://jieun9282.github.io/kakao/">
+<meta property="og:image" content="https://jieun9282.github.io/assets/hero.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%231E3D32'/%3E%3Ctext x='50' y='70' font-family='Georgia' font-size='60' fill='%23F6F3EC' text-anchor='middle'%3EA%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;600;700;800&family=Noto+Sans+KR:wght@400;500;700;900&display=swap"></noscript>
+<style>
+  :root{
+    --bg:#EDE9E2; --paper:#FFFFFF; --ink:#17181A; --ink-soft:#3B3A36; --muted:#8C8578;
+    --line:#DCD5C8; --line-soft:#E8E3DA; --accent:#1E3D32; --accent-soft:#E4EBE6;
+    --gold:#E0A24C; --cream:#F6F3EC; --hdr:54px;
+  }
+  *{box-sizing:border-box;-webkit-tap-highlight-color:transparent;}
+  html,body{margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--bg);}
+  body{
+    background:var(--bg);color:var(--ink);min-height:100vh;min-height:-webkit-fill-available;
+    font-family:"Archivo","Noto Sans KR",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",sans-serif;
+    font-weight:400;letter-spacing:-.01em;line-height:1.5;word-break:keep-all;overflow-wrap:break-word;
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:calc(26px + env(safe-area-inset-bottom,0px));
+  }
+  .hdr{
+    position:sticky;top:0;z-index:30;display:flex;align-items:center;justify-content:space-between;
+    height:calc(var(--hdr) + env(safe-area-inset-top,0px));padding:env(safe-area-inset-top,0px) 18px 0;
+    background:var(--cream);border-bottom:2px solid var(--ink);
+  }
+  .logo{font-family:"Archivo","Noto Sans KR",sans-serif;font-weight:800;font-size:20px;letter-spacing:-.01em;line-height:1;text-transform:uppercase;}
+  .hdr-tag{font-family:"Archivo",sans-serif;font-size:9.5px;font-weight:700;letter-spacing:.2em;color:var(--muted);background:var(--paper);border:1px solid var(--line);padding:5px 8px 4px;}
+  .wrap{width:100%;max-width:440px;margin:0 auto;padding:26px 18px 0;}
+  .eyebrow{margin:0;display:flex;align-items:center;gap:8px;font-size:10px;font-weight:700;letter-spacing:.22em;color:var(--accent);}
+  .eyebrow::before{content:"";display:inline-block;width:18px;height:2px;background:var(--gold);}
+  h1{margin:10px 0 0;font-family:"Archivo","Noto Sans KR",sans-serif;font-weight:800;font-size:31px;line-height:1.14;letter-spacing:-.035em;}
+  .lead{margin:12px 0 0;font-size:13.5px;line-height:1.65;color:var(--ink-soft);}
+  .lead b{font-weight:700;color:var(--ink);}
+  .idcard{margin-top:24px;background:var(--paper);border:2px solid var(--ink);padding:20px 16px 15px;text-align:center;position:relative;}
+  .idcard::before{content:"";position:absolute;left:-2px;top:-2px;width:56px;height:6px;background:var(--accent);}
+  .idlabel{display:block;font-size:10px;font-weight:700;letter-spacing:.26em;color:var(--muted);}
+  .idvalue{
+    display:block;width:100%;margin:8px 0 0;padding:4px 0;border:0;background:none;color:var(--ink);
+    font-family:"Archivo",sans-serif;font-size:38px;font-weight:800;letter-spacing:.05em;line-height:1.12;text-align:center;cursor:pointer;
+    -webkit-user-select:all;user-select:all;font-variant-numeric:tabular-nums;appearance:none;-webkit-appearance:none;
+  }
+  .idvalue:focus{outline:none;}
+  .idvalue:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+  .idhint{display:block;margin-top:6px;font-size:11px;color:var(--muted);}
+  .btn{
+    display:flex;align-items:center;justify-content:center;gap:9px;width:100%;min-height:56px;padding:15px 16px;border-radius:2px;
+    font-family:"Archivo","Noto Sans KR",sans-serif;font-size:15.5px;font-weight:700;letter-spacing:-.01em;line-height:1.3;
+    text-decoration:none;cursor:pointer;appearance:none;-webkit-appearance:none;
+    transition:transform .12s ease,background-color .16s ease,opacity .16s ease;
+  }
+  .btn:active{transform:scale(.985);}
+  .btn:focus{outline:none;}
+  .btn:focus-visible{outline:2px solid var(--ink);outline-offset:2px;}
+  .btn svg{width:18px;height:18px;flex:0 0 auto;display:block;}
+  .cta{margin-top:18px;background:var(--accent);color:var(--cream);border:2px solid var(--accent);box-shadow:0 10px 24px rgba(30,61,50,.22);}
+  .cta:active{background:#163027;}
+  .ghost{margin-top:9px;background:var(--paper);color:var(--ink);border:2px solid var(--ink);}
+  .ghost:active{background:#F1EDE4;}
+  .note{margin:11px 4px 0;text-align:center;font-size:11.5px;line-height:1.6;color:var(--muted);}
+  .fallback{margin-top:12px;padding:13px 13px 12px;background:var(--accent-soft);border:1.5px solid var(--accent);border-radius:2px;}
+  .fallback[hidden]{display:none;}
+  .fallback p{margin:0 0 9px;font-size:12px;line-height:1.55;color:var(--accent);text-align:center;font-weight:500;}
+  .fallback-in{
+    display:block;width:100%;height:46px;padding:0 10px;border:1.5px solid var(--accent);border-radius:2px;background:var(--paper);
+    font-family:"Archivo",sans-serif;font-size:20px;font-weight:700;letter-spacing:.06em;color:var(--ink);text-align:center;
+  }
+  .fallback-in:focus{outline:2px solid var(--gold);outline-offset:1px;}
+  .steps{margin-top:28px;border-top:2px solid var(--ink);padding-top:17px;}
+  .steps-t{margin:0;font-family:"Archivo","Noto Sans KR",sans-serif;font-weight:800;font-size:15px;letter-spacing:-.02em;}
+  .steps-t span{font-weight:500;color:var(--muted);font-size:12.5px;letter-spacing:0;}
+  .step-list{list-style:none;margin:9px 0 0;padding:0;}
+  .step-list li{display:flex;align-items:flex-start;gap:11px;padding:11px 0;}
+  .step-list li + li{border-top:1px solid var(--line);}
+  .num{flex:0 0 22px;width:22px;height:22px;margin-top:1px;background:var(--accent);color:var(--cream);font-family:"Archivo",sans-serif;font-size:11.5px;font-weight:700;line-height:22px;text-align:center;}
+  .txt{font-size:13.5px;line-height:1.6;color:var(--ink-soft);}
+  .txt b{font-weight:700;color:var(--ink);}
+  .links{display:flex;flex-direction:column;gap:8px;margin-top:22px;}
+  .link{
+    display:flex;align-items:center;gap:12px;padding:14px 13px;background:var(--paper);border:1px solid var(--line);border-radius:2px;
+    text-decoration:none;color:var(--ink);transition:transform .12s ease,border-color .16s ease;
+  }
+  .link:active{transform:scale(.99);border-color:var(--ink);}
+  .link:focus-visible{outline:2px solid var(--accent);outline-offset:2px;}
+  .link-ico{flex:0 0 38px;width:38px;height:38px;display:grid;place-items:center;background:var(--accent-soft);color:var(--accent);}
+  .link-ico svg{width:18px;height:18px;display:block;}
+  .link-tx{flex:1;min-width:0;display:block;}
+  .link-tx b{display:block;font-size:14px;font-weight:700;letter-spacing:-.02em;line-height:1.4;}
+  .link-tx span{display:block;margin-top:2px;font-size:11.5px;color:var(--muted);line-height:1.45;}
+  .link-go{flex:0 0 auto;color:#B8B0A2;display:flex;}
+  .link-go svg{width:17px;height:17px;display:block;}
+  .foot{margin:26px 0 0;padding:16px 0 4px;border-top:1px solid var(--line);text-align:center;font-family:"Archivo",sans-serif;font-size:10.5px;font-weight:600;letter-spacing:.2em;color:#A79F92;text-transform:uppercase;}
+  .toast{
+    position:fixed;left:50%;bottom:calc(24px + env(safe-area-inset-bottom,0px));transform:translate(-50%,14px);
+    width:max-content;max-width:calc(100vw - 36px);padding:13px 16px;border-radius:2px;
+    background:var(--ink);color:var(--cream);border-left:3px solid var(--gold);
+    font-size:13px;font-weight:600;line-height:1.5;text-align:center;
+    opacity:0;pointer-events:none;transition:opacity .2s ease,transform .2s ease;z-index:60;
+    box-shadow:0 10px 28px rgba(23,24,26,.3);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  @media (max-width:359px){
+    h1{font-size:27px;}
+    .idvalue{font-size:32px;}
+    .btn{font-size:14.5px;}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none !important;animation:none !important;}}
+</style>
+</head>
+<body>
+<header class="hdr">
+  <span class="logo">AURA VAULT</span>
+  <span class="hdr-tag">KAKAO LINK</span>
+</header>
+
+<main class="wrap">
+  <p class="eyebrow">KAKAO TALK</p>
+  <h1>카카오톡으로<br>문의하기</h1>
+  <p class="lead">아래 아이디를 복사해 카카오톡에서 <b>친구 추가</b> 후, 찾으시는 상품 사진과 함께 문의해 주세요. 확인 후 순차적으로 안내해 드립니다.</p>
+
+  <section class="idcard" aria-label="카카오톡 아이디">
+    <span class="idlabel">KAKAO ID</span>
+    <button type="button" class="idvalue" id="kakaoId" aria-label="카카오톡 아이디 vivid078 복사">vivid078</button>
+    <span class="idhint">아이디를 눌러도 복사됩니다</span>
+  </section>
+
+  <a class="btn cta" id="mainBtn" href="kakaotalk://" rel="noopener">
+    <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+      <rect x="8.5" y="8.5" width="10.5" height="11" rx="1.6" stroke="currentColor" stroke-width="1.8"/>
+      <path d="M15.2 8.5V6.7A2.2 2.2 0 0 0 13 4.5H7.2A2.2 2.2 0 0 0 5 6.7v7.4a2.2 2.2 0 0 0 2.2 2.2h1.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    <span>아이디 복사하고 카톡 열기</span>
+  </a>
+  <button type="button" class="btn ghost" id="copyBtn">아이디만 복사하기</button>
+
+  <p class="note">카카오톡이 자동으로 열리지 않으면, 복사된 아이디를 카카오톡에 붙여넣어 주세요.</p>
+
+  <div class="fallback" id="fallback" hidden>
+    <p>자동 복사가 안 되면 아래 아이디를 길게 눌러 선택한 뒤 복사해 주세요.</p>
+    <input class="fallback-in" id="fallbackInput" type="text" readonly value="vivid078" aria-label="카카오톡 아이디 vivid078">
+  </div>
+
+  <section class="steps">
+    <h2 class="steps-t">이용 방법 <span>(3단계)</span></h2>
+    <ol class="step-list">
+      <li><span class="num">1</span><span class="txt">위 버튼을 눌러 아이디 <b>vivid078</b> 복사</span></li>
+      <li><span class="num">2</span><span class="txt">카카오톡 상단 <b>친구 추가(+)</b> → <b>ID로 추가</b></span></li>
+      <li><span class="num">3</span><span class="txt">복사한 아이디를 붙여넣고 채팅으로 문의</span></li>
+    </ol>
+  </section>
+
+  <nav class="links" aria-label="바로가기">
+    <a class="link" href="https://jieun9282.github.io/">
+      <span class="link-ico">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.7"/>
+          <path d="M3.5 12h17M12 3.5c2.5 2.6 3.8 5.5 3.8 8.5s-1.3 5.9-3.8 8.5c-2.5-2.6-3.8-5.5-3.8-8.5S9.5 6.1 12 3.5z" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span class="link-tx"><b>AURA VAULT 쇼룸 보기</b><span>전체 상품 아카이브</span></span>
+      <span class="link-go"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5.5L15.5 12 9 18.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </a>
+    <a class="link" href="https://open.kakao.com/o/sMUN8c0i" target="_blank" rel="noopener noreferrer">
+      <span class="link-ico">
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M12 4.2c-4.6 0-8.2 2.9-8.2 6.5 0 2.1 1.2 4 3.1 5.2l-.8 2.9 3.4-2c.8.2 1.6.3 2.5.3 4.6 0 8.2-2.9 8.2-6.5s-3.6-6.4-8.2-6.4z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+        </svg>
+      </span>
+      <span class="link-tx"><b>오픈채팅으로 문의하기</b><span>카카오톡 오픈채팅 바로가기</span></span>
+      <span class="link-go"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 5.5L15.5 12 9 18.5" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </a>
+  </nav>
+
+  <footer class="foot">© AURA VAULT</footer>
+</main>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+  var KAKAO_ID = "vivid078";
+  var toast = document.getElementById("toast");
+  var idBtn = document.getElementById("kakaoId");
+  var mainBtn = document.getElementById("mainBtn");
+  var copyBtn = document.getElementById("copyBtn");
+  var fallback = document.getElementById("fallback");
+  var fallbackInput = document.getElementById("fallbackInput");
+  var ua = navigator.userAgent || "";
+  var isAndroid = /Android/i.test(ua);
+  var isIOS = /iPad|iPhone|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  var appUrl = isAndroid ? "intent://#Intent;scheme=kakaotalk;package=com.kakao.talk;end" : "kakaotalk://";
+  var toastTimer = null;
+  var busy = false;
+
+  if(mainBtn && appUrl) mainBtn.setAttribute("href", appUrl);
+
+  function showToast(msg){
+    if(!toast) return;
+    toast.textContent = msg;
+    toast.classList.add("show");
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove("show"); }, 3400);
+  }
+
+  /* iOS(WKWebView)·구형 안드로이드 인앱 브라우저용 복사 */
+  function legacyCopy(text){
+    var ta = document.createElement("textarea");
+    ta.value = text;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed"; ta.style.top = "0"; ta.style.left = "0";
+    ta.style.width = "1px"; ta.style.height = "1px"; ta.style.padding = "0";
+    ta.style.border = "0"; ta.style.outline = "0"; ta.style.boxShadow = "none";
+    ta.style.background = "transparent"; ta.style.opacity = "0"; ta.style.fontSize = "16px";
+    document.body.appendChild(ta);
+    var ok = false;
+    try{
+      if(isIOS){
+        ta.contentEditable = "true"; ta.readOnly = false;
+        var range = document.createRange(); range.selectNodeContents(ta);
+        var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
+        ta.setSelectionRange(0, 999999);
+      } else {
+        ta.focus(); ta.select(); ta.setSelectionRange(0, 999999);
+      }
+      ok = document.execCommand("copy");
+    }catch(e){ ok = false; }
+    document.body.removeChild(ta);
+    try{ if(document.activeElement && document.activeElement.blur) document.activeElement.blur(); }catch(e){}
+    return ok;
+  }
+
+  function selectIdText(){
+    try{
+      if(!idBtn) return false;
+      var range = document.createRange(); range.selectNodeContents(idBtn);
+      var sel = window.getSelection(); sel.removeAllRanges(); sel.addRange(range);
+      return true;
+    }catch(e){ return false; }
+  }
+
+  function markSuccess(){
+    if(fallback) fallback.hidden = true;
+    showToast("✓ " + KAKAO_ID + " 복사 완료! 카톡에서 친구 추가해 주세요.");
+  }
+
+  function markFail(){
+    showToast("복사가 안 되면 카톡 ID " + KAKAO_ID + " 을 길게 눌러 직접 복사해 주세요.");
+    if(fallback) fallback.hidden = false;
+    if(fallbackInput){
+      try{
+        fallbackInput.focus();
+        fallbackInput.select();
+        fallbackInput.setSelectionRange(0, KAKAO_ID.length);
+      }catch(e){}
+    }
+    selectIdText();
+  }
+
+  function copyId(){
+    if(busy) return;
+    busy = true;
+    setTimeout(function(){ busy = false; }, 650);
+    var legacyOk = false;
+    try{ legacyOk = legacyCopy(KAKAO_ID); }catch(e){ legacyOk = false; }
+    if(legacyOk){ markSuccess(); return; }
+    var clip = null;
+    try{
+      if(navigator.clipboard && navigator.clipboard.writeText) clip = navigator.clipboard.writeText(KAKAO_ID);
+    }catch(e){ clip = null; }
+    if(clip && clip.then){ clip.then(markSuccess, markFail); }
+    else { markFail(); }
+  }
+
+  if(idBtn) idBtn.addEventListener("click", function(){ copyId(); });
+  if(copyBtn) copyBtn.addEventListener("click", function(){ copyId(); });
+  if(mainBtn) mainBtn.addEventListener("click", function(){ copyId(); });
+
+  if(fallbackInput){
+    fallbackInput.addEventListener("focus", function(){ try{ fallbackInput.select(); }catch(e){} });
+    fallbackInput.addEventListener("click", function(){ try{ fallbackInput.select(); }catch(e){} });
+  }
+})();
+</script>
+</body>
+</html>
